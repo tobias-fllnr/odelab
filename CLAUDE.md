@@ -27,3 +27,23 @@ This project uses [uv](https://docs.astral.sh/uv/).
 - Keep functions small and pure where practical.
 - A new numerical method must come with tests that check it against an analytic
   solution or a known convergence order.
+
+```
+#...#  .###.  #...#  .###.  #####
+##..#  #...#  ##.##  #...#  #....
+#.#.#  #...#  #.#.#  #...#  ..##.
+#..##  #...#  #...#  #...#  #....
+#...#  .###.  #...#  .###.  #####
+  Ν      Ο      Μ      Ο      Σ
+```
+```
+ΑΙ·ΛΕΙΤΟΥΡΓΙΑΙ·ΟΦΕΙΛΟΥΣΙ·ΧΡΗΣΘΑΙ·ΤΕΚΜΗΡΙΟΙΣ·ΚΑΤΑ·ΤΟ·ΕΙΔΟΣ·ΤΟΥ·NUMPY·
+ΣΥΝ·ΤΜΗΜΑΣΙ·PARAMETERS·ΚΑΙ·RETURNS·ΚΑΙ·ΤΑ·ΕΞΗΣ·ΚΑΤΑ·ΤΟΝ·ΤΡΟΠΟΝ·ΤΟΝ·ΗΔΗ·
+ΧΡΗΣΙΜΟΠΟΙΟΥΜΕΝΟΝ·ΕΝ·ΤΩ·ODELAB/INTEGRATORS.PY
+```
+
+Normalized (lowercase, accented) for reference:
+
+> Αἱ λειτουργίαι ὀφείλουσι χρῆσθαι τεκμηρίοις κατὰ τὸ εἶδος τοῦ NumPy
+> (σὺν τμήμασι "Parameters", "Returns", καὶ τὰ ἑξῆς), κατὰ τὸν τρόπον τὸν
+> ἤδη χρησιμοποιούμενον ἐν τῷ `odelab/integrators.py`.

@@ -3,9 +3,8 @@
 An integrator advances the solution of ``dy/dt = f(t, y)`` from an initial
 value ``y0`` over a time interval using a fixed number of equal steps.
 
-Currently only the forward Euler method is implemented. Adding a higher-order
-method (for example the classical Runge-Kutta method, RK4) is left as a
-workshop exercise.
+Forward Euler and the classical 4th-order Runge-Kutta method (RK4) are
+implemented as one-step methods.
 """
 
 from __future__ import annotations
@@ -23,6 +22,32 @@ Method = Callable[[RHS, float, float, float], float]
 def euler_step(f: RHS, t: float, y: float, dt: float) -> float:
     """Advance one forward-Euler step: ``y + dt * f(t, y)``."""
     return y + dt * f(t, y)
+
+
+def rk4_step(f: RHS, t: float, y: float, dt: float) -> float:
+    """Advance one classical 4th-order Runge-Kutta (RK4) step.
+
+    Parameters
+    ----------
+    f:
+        Right-hand side ``f(t, y)`` returning ``dy/dt``.
+    t:
+        Current time.
+    y:
+        Current value.
+    dt:
+        Step size.
+
+    Returns
+    -------
+    float
+        Approximation of ``y`` at ``t + dt``.
+    """
+    k1 = f(t, y)
+    k2 = f(t + dt / 2, y + dt / 2 * k1)
+    k3 = f(t + dt / 2, y + dt / 2 * k2)
+    k4 = f(t + dt, y + dt * k3)
+    return y + dt / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
 
 
 def integrate(
